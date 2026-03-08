@@ -1,0 +1,8 @@
+bazel_dep(name = "rules_swift", version = "3.2.0")
+bazel_dep(name = "rules_cc", version = "0.0.9")
+bazel_dep(name = "apple_support", version = "1.11.0")
+
+apple_cc_configure = use_extension("@apple_support//crosstool:setup.bzl", "apple_cc_configure_extension")
+use_repo(apple_cc_configure, "local_config_apple_cc")
+register_toolchains("@local_config_apple_cc//:all")
+

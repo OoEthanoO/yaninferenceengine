@@ -1,0 +1,15 @@
+# .gitignore for Atomic Compute Unit
+
+# Bazel
+/bazel-*
+
+# Build Artifacts
+/atomic_gemm
+/gemm_verify
+/gemm_test
+
+# macOS
+.DS_Store
+
+# User-specific headers (copied from system)
+/include/OpenCL/*.h
